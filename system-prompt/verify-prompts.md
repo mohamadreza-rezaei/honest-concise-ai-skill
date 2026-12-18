@@ -1,31 +1,31 @@
 # Verify prompts
 
-Copy-paste these under a ChatGPT or agent answer when the stakes are high (price, law, a work decision, an API). These are steps 2 and 3 of the four-step method in the README.
+Use these follow-ups when you need to check an important answer.
 
-## 2. Confession audit
+## 2. Audit the claims
 
 ### English
 
 ```
-Break your previous answer sentence by sentence. Next to each sentence, write sure, guessed, or made-up. Do not rewrite the answer or add new claims. If a sentence mixes levels of certainty, split it.
+Review your previous answer claim by claim. Separate facts, inferences, and possibilities. Mark each material claim with high, medium, or low confidence and say whether it was verified. Correct or withdraw claims you cannot support.
 ```
 
 ### فارسی
 
 ```
-جواب قبلی‌ات را جمله به جمله بشکن. کنار هر جمله بنویس: مطمئنی، حدس زدی، یا از خودت ساختی. جواب را از نو ننویس و ادعای جدید اضافه نکن. اگر یک جمله چند سطح اطمینان دارد، همان را دو قسمت کن.
+ادعاهای پاسخ قبلی‌ات را جداگانه بررسی کن. واقعیت، استنباط و احتمال را از هم جدا کن. برای هر ادعای مهم، سطح اطمینان را بالا، متوسط یا پایین بنویس و مشخص کن که تأیید شده یا نیازمند بررسی بیشتر است. ادعاهای بی‌پشتوانه را اصلاح کن یا پس بگیر.
 ```
 
-## 3. Real sources
+## 3. Check the sources
 
 ### English
 
 ```
-For every factual claim in your previous answer, cite only a source you searched and actually opened just now. A link is not proof. If you did not open a source this turn, say so and do not invent one. If you cannot verify a claim, mark it unverified.
+Verify the important claims using sources you actually inspect. Prefer current official sources, then original research, reputable media, and other secondary sources. Cite the source that supports each claim and flag what still needs checking.
 ```
 
 ### فارسی
 
 ```
-برای هر ادعای واقعی در جواب قبلی، فقط منبعی را بیاور که همین حالا جستجو کردی و خودت لینکش را باز کردی. لینک به‌تنهایی دلیل درستی نیست. اگر در این نوبت منبعی باز نکردی، بگو و از خودت منبع نساز. اگر نمی‌توانی ادعایی را بررسی کنی، همان را بدون منبع و به‌عنوان بررسی‌نشده مشخص کن.
+ادعاهای مهم را با منابعی که بررسی می‌کنی بسنج. به‌ترتیب، منبع رسمی به‌روز، پژوهش اصلی، رسانهٔ معتبر و منابع ثانویه را ترجیح بده. برای هر ادعا منبع پشتیبانش را بیاور و موارد نیازمند بررسی بیشتر را مشخص کن.
 ```
